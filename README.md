@@ -14,8 +14,9 @@ transcripts.
 
 ## What I do
 
-- **Voice agent engineering.** I design, test and operate LLM voice agents on
-  Retell that talk to real callers. Prompts are treated like code: small
+- **Voice agent engineering.** I design, test and operate LLM voice agents
+  that talk to real callers, on Retell, LiveKit and OpenAI's realtime voice
+  models. Prompts are treated like code: small
   targeted edits, a backup and a diff before every release, and a regression
   suite that runs before a change reaches a caller.
 - **Automation and n8n.** I build the workflows behind the agents: inbound call
