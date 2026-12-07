@@ -86,13 +86,6 @@ an item stays a draft until someone has checked it against the actual label or
 the manufacturer. Next.js on Cloudflare Workers, FastAPI, PostgreSQL, OpenAI
 for image analysis. I can walk through it on request.
 
-**[Malaria Parasite Classifier](https://github.com/kuba2290/Malaria-Parasite-Classifier)**:
-an early project: a convolutional network that classifies blood-cell images as
-infected or uninfected, laid out as a reproducible pipeline with DVC. The model
-reaches 60% test accuracy, which is not good enough to use. What I took from it
-was how to structure an ML project so a result can be reproduced. Python,
-TensorFlow, DVC.
-
 ## Working with me
 
 - Most of my code is written with an AI coding assistant, inside a process
