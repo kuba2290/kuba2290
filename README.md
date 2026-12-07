@@ -99,4 +99,4 @@ for image analysis. I can walk through it on request.
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/solomonekunola/)
+[LinkedIn](https://www.linkedin.com/in/solomonekunola/) · [smide223@gmail.com](mailto:smide223@gmail.com)
